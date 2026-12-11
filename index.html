@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Novo Estilo Pizzaria – Peça pelo WhatsApp</title>
+<meta name="claude:search" content="Página de vendas e cardápio de uma pizzaria delivery em vermelho, verde e branco. A promoção de sexta abre a página; o cliente escolhe sabores num cardápio simples, preenche nome, endereço e pagamento e envia o pedido pronto pelo WhatsApp. Inclui combo promocional de sexta-feira com duas pizzas grandes e refrigerante.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--r:#a82a1a;--rd:#7e1f12;--g:#1d8a3a;--bg:light-dark(#fff,#140c0c);--card:light-dark(#fff,#221616);--soft:light-dark(#fbf2f1,#1c1212);--ink:light-dark(#1b1414,#f7efee);--mut:light-dark(#6d5f5e,#bfaeac);--line:light-dark(#eee1df,#3a2828)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.3px}
+.w{max-width:1240px;margin:0 auto;padding:0 18px}
+button,input,select,textarea{font:inherit;font-size:16px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--r);color:#fff;font-weight:800;text-decoration:none}
+.btn.g{background:var(--g)}
+.flag{height:6px;background:linear-gradient(90deg,var(--g) 0 33.3%,#fff 33.3% 66.6%,var(--r) 66.6%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--r);color:#fff}
+header .w{display:flex;align-items:center;gap:12px;height:60px}
+header{border-bottom:1px solid rgba(255,255,255,.18)}
+header img{border:2px solid #fff;width:40px;height:40px;border-radius:50%;background:#fff}
+header .nm{display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1.1}
+header b{font-family:Anton,sans-serif;font-weight:400;font-size:21px;letter-spacing:.5px}
+header .nm span{background:var(--g);color:#fff;font-weight:800;font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+@media(max-width:420px){header b{font-size:17px}header .nm{gap:2px 6px}}
+header nav{margin-left:auto;display:flex;gap:6px;flex:none}
+header nav a{white-space:nowrap}
+header nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px;border-radius:999px}
+header nav a:hover{background:rgba(255,255,255,.15)}
+@media(max-width:640px){header nav .h{display:none}}
+</style>
+<header><div class="w"><img src="logo.png" alt="Logo Novo Estilo Pizzaria"><div class="nm"><b>PIZZARIA NOVO ESTILO</b><span>Zona Sul</span></div><nav><a class="h" href="#cardapio">Cardápio</a><a href="#pedido" id="navCart" style="background:#fff;color:var(--r)">Pedido (0)</a></nav></div></header>
+
+<style>
+#promo{background:radial-gradient(120% 90% at 75% 30%,#b83322 0,var(--r) 45%,#7e1f12 100%);color:#fff;overflow:hidden}
+#promo .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;padding-block:36px 44px;align-items:center}
+#promo .tg{display:inline-block;background:var(--g);color:#fff;padding:6px 14px;border-radius:999px;font-weight:800;font-size:14px}
+#promo h1{font-size:clamp(36px,5.6vw,64px);text-transform:uppercase;margin:12px 0 10px}
+#promo .price{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#promo .price b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(54px,7vw,84px);line-height:1;background:#fff;color:var(--r);padding:4px 16px 6px;border-radius:14px}
+#promo .price s{font-size:17px;opacity:.8;display:block}
+#promo .price span{font-weight:700;line-height:1.25}
+#promo .cond{margin:8px 0 12px;font-size:14px;opacity:.85}
+.free{display:flex;align-items:center;gap:12px;max-width:500px;background:#fff;color:var(--g);border-radius:14px;padding:10px 14px;margin-bottom:16px;border-left:6px solid var(--g)}
+.free svg{width:34px;height:34px;flex:none}
+.free b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:22px;line-height:1.1;text-transform:uppercase}
+.free span{display:block;color:#1b1414;font-size:14px;font-weight:700}
+.pick{max-width:500px;background:rgba(0,0,0,.16);border-radius:18px;padding:14px}
+.pick h3{font-family:inherit;font-weight:800;font-size:16px;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.pick h3 em{font-style:normal;background:#fff;color:var(--r);width:24px;height:24px;border-radius:50%;display:inline-grid;place-items:center;font-size:14px}
+.pick h3 + .ch{margin-bottom:14px}
+.ch{display:flex;flex-wrap:wrap;gap:6px}
+.ch button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid rgba(255,255,255,.75);background:transparent;color:#fff;font-weight:700;font-size:15px}
+.ch button[aria-pressed=true]{background:#fff;color:var(--r);border-color:#fff}
+.ch button[aria-pressed=true]::before{content:"✓ "}
+.pick .btn{width:100%;min-height:56px;font-size:17px;margin-top:14px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.vis{position:relative;height:clamp(300px,42vw,500px)}
+.vis img{position:absolute;object-fit:cover;border:5px solid #fff;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.vis .f2{width:84%;height:94%;left:2%;top:3%;transform:rotate(-3deg)}
+.vis .cc{border:0;border-radius:0;box-shadow:none;object-fit:contain;height:74%;width:auto;right:1%;bottom:-3%;filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+@media(max-width:760px){#promo .w{grid-template-columns:1fr;gap:20px;padding-block:22px 30px}.vis{order:-1;height:240px}}
+</style>
+<section id="promo"><div class="w">
+  <div>
+    <span class="tg" id="tg">Promoção de sexta</span>
+    <h1>2 pizzas grandes<br>+ Coca 1,5L</h1>
+    <div class="price"><b>R$ 52,90</b><span><s>R$ 97,80</s>pelas duas</span></div>
+    <p class="cond">Pizzas grandes de 8 fatias</p>
+    <div class="free"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="17" r="2" fill="currentColor"/><circle cx="17" cy="17" r="2" fill="currentColor"/></svg><div><b>Entrega grátis</b><span id="zona">para todos os bairros da Zona Sul</span></div></div>
+    <div class="pick">
+      <h3><em>1</em> Toque para escolher o 1º sabor</h3><div class="ch" id="c1"></div>
+      <h3><em>2</em> Toque para escolher o 2º sabor</h3><div class="ch" id="c2"></div>
+      <button class="btn g" id="addCombo"></button>
+    </div>
+  </div>
+  <div class="vis" aria-hidden="true">
+    <img class="f2" src="foto2.jpg" alt="">
+    <img class="cc" src="coca.png" alt="">
+  </div>
+</div></section>
+
+<style>
+#cardapio{padding-block:44px}
+#cardapio h2{font-size:clamp(32px,5vw,48px);color:var(--r)}
+#cardapio .sub{color:var(--mut);margin:4px 0 14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 36px}
+.cats h3{font-size:22px;color:var(--g);margin:16px 0 4px}
+.it{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.it .t{flex:1}
+.it .t small{display:block;color:var(--mut);font-size:14px}
+.it .pr{font-weight:800;white-space:nowrap}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:40px;height:40px;border-radius:50%;border:0;background:var(--r);color:#fff;font-size:20px;font-weight:800;line-height:1}
+.qty button.m{background:var(--soft);color:var(--r)}
+.qty span{min-width:20px;text-align:center;font-weight:800}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+</style>
+<section id="cardapio"><div class="w">
+  <h2>Cardápio</h2>
+  <p class="sub">Pizzas grandes, 8 fatias. Meio a meio: avise nas observações.</p>
+  <div class="cats" id="grid"></div>
+  <p class="note">Sabores e preços de exemplo, para ajustar ao cardápio real da casa.</p>
+</div></section>
+
+<style>
+#pedido{background:var(--soft);padding-block:48px}
+#pedido h2{font-size:clamp(34px,5vw,52px);color:var(--r);margin-bottom:18px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.box h3{font-size:24px;margin-bottom:10px}
+.ln{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.ln .t{flex:1}
+.ln .t small{display:block;color:var(--mut)}
+.ln .v{font-weight:800;white-space:nowrap}
+.ln button{width:36px;height:36px;border-radius:50%;border:0;background:var(--soft);color:var(--r);font-weight:800}
+.tot{display:flex;justify-content:space-between;font-size:22px;font-weight:800;padding-top:14px}
+.tot b{color:var(--g)}
+.empty{color:var(--mut);padding:12px 0}
+.f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.f .full{grid-column:1/-1}
+.f label{display:block;font-weight:800;font-size:14px;margin-bottom:4px}
+.f input,.f select,.f textarea{width:100%;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.f textarea{min-height:80px;resize:vertical}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border:2px solid var(--line);border-radius:12px;cursor:pointer;margin:0;padding:0 10px;text-align:center}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg input:checked+span{color:#fff}
+.seg label:has(input:checked){background:var(--g);border-color:var(--g);color:#fff}
+.seg label:has(input:focus-visible){outline:3px solid var(--r);outline-offset:2px}
+.send{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.send .btn{width:100%;min-height:56px;font-size:18px}
+.send .alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.info{margin:0;padding:12px 14px;border-radius:12px;background:light-dark(#eef8f1,#14281b);color:var(--g);font-weight:700;font-size:15px}
+.err{color:var(--r);font-weight:800;min-height:1.4em;margin:0}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.how div{background:var(--card);border-radius:14px;padding:12px;border-left:5px solid var(--g);font-size:15px}
+.how b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:20px;color:var(--r)}
+@media(max-width:820px){.cols{grid-template-columns:1fr}.how{grid-template-columns:1fr}}
+@media(max-width:480px){.f{grid-template-columns:1fr}}
+</style>
+<section id="pedido"><div class="w">
+  <h2>Seu pedido</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>Carrinho</h3>
+      <div id="cart"></div>
+      <div class="tot"><span>Total</span><b id="total">R$ 0,00</b></div>
+      <p class="note" id="zona2">Entrega grátis para todos os bairros da Zona Sul.</p>
+    </div>
+    <form class="box" id="form" novalidate>
+      <h3>Finalizar</h3>
+      <div class="f">
+        <div class="full"><label for="nome">Nome</label><input id="nome" autocomplete="name"></div>
+        <div class="full"><label for="obs">Observações (opcional)</label><input id="obs" placeholder="Ex.: meio calabresa, meio milho"></div>
+      </div>
+      <div class="send">
+        <p class="err" id="err" role="alert"></p>
+        <a class="btn g" id="wa" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+      </div>
+    </form>
+  </div>
+</div></section>
+
+<style>
+footer{background:#1b1414;color:#f3e9e8;padding-block:30px 90px;text-align:center;font-size:15px}
+footer img{width:72px;height:72px;border-radius:50%;background:#fff;margin-bottom:8px}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.bar a{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--g);color:#fff;text-decoration:none;font-weight:800;border-radius:999px;padding:14px 22px;box-shadow:0 10px 26px rgba(0,0,0,.3);max-width:560px;margin:0 auto}
+.bar.on{display:block}
+.bar.on.hide{display:none}
+</style>
+<footer><div class="flag" style="max-width:220px;margin:0 auto 18px"></div><img src="logo.png" alt=""><div><b>Novo Estilo Pizzaria</b> · O prazer de comer bem!</div><div style="opacity:.75;margin-top:4px">Av. Dr. João Guimarães, 266 · Vila Sônia, São Paulo</div><div style="opacity:.75">Pedidos pelo WhatsApp (11) 96898-3286</div><div style="opacity:.6;font-size:13px;margin-top:8px">CNPJ 34.402.242/0001-23</div></footer>
+<div class="bar" id="bar"><a href="#pedido"><span id="barQ">0 itens</span><span>Ver pedido · <span id="barT">R$ 0,00</span></span></a></div>
+
+<script>
+{
+// ▼ Troque pelo WhatsApp da pizzaria (DDI + DDD + número, só dígitos)
+const WA='5511968983286';
+const COMBO=52.90;
+const M=[
+ {c:'Tradicionais',n:'Mussarela',d:'Molho de tomate, mussarela, tomate e orégano.',p:42.90,t:1},
+ {c:'Tradicionais',n:'Calabresa',d:'Calabresa fatiada, cebola, azeitona e orégano.',p:44.90,t:1},
+ {c:'Tradicionais',n:'Marguerita',d:'Mussarela, tomate, manjericão e parmesão.',p:44.90,t:1},
+ {c:'Tradicionais',n:'Milho',d:'Mussarela, milho verde, azeitona e orégano.',p:42.90,t:1},
+ {c:'Tradicionais',n:'Napolitana',d:'Mussarela, tomate, parmesão e alho.',p:44.90,t:1},
+ {c:'Tradicionais',n:'Baiana',d:'Calabresa moída, pimenta, ovo, cebola e mussarela.',p:46.90,t:1},
+ {c:'Especiais',n:'Portuguesa',d:'Presunto, ovo, cebola, ervilha, palmito e mussarela.',p:49.90,t:1},
+ {c:'Especiais',n:'Frango com Catupiry',d:'Frango desfiado temperado com Catupiry.',p:49.90,t:1},
+ {c:'Especiais',n:'Quatro Queijos',d:'Mussarela, provolone, parmesão e Catupiry.',p:52.90},
+ {c:'Especiais',n:'Atum',d:'Atum sólido, cebola, azeitona e mussarela.',p:52.90},
+ {c:'Especiais',n:'Pepperoni',d:'Pepperoni fatiado sobre mussarela.',p:54.90},
+ {c:'Especiais',n:'Carne Seca com Catupiry',d:'Carne seca desfiada, cebola roxa e Catupiry.',p:59.90,h:'Mais pedida'},
+ {c:'Doces',n:'Chocolate',d:'Chocolate ao leite com granulado.',p:44.90},
+ {c:'Doces',n:'Prestígio',d:'Chocolate com coco ralado.',p:46.90},
+ {c:'Doces',n:'Romeu e Julieta',d:'Mussarela com goiabada cremosa.',p:44.90},
+ {c:'Bebidas',n:'Coca-Cola 2L',d:'Gelada.',p:15.90},
+ {c:'Bebidas',n:'Coca-Cola 1,5L',d:'Gelada.',p:12.90},
+ {c:'Bebidas',n:'Guaraná Antarctica 2L',d:'Gelado.',p:12.90},
+ {c:'Bebidas',n:'Refrigerante lata 350ml',d:'Coca, Coca Zero ou Guaraná (avise nas observações).',p:6.50}
+];
+M.forEach((x,i)=>x.id='m'+i);
+const R=v=>'R$ '+v.toFixed(2).replace('.',',');
+const $=id=>document.getElementById(id);
+const cats=[...new Set(M.map(x=>x.c))];
+let cat=cats[0];
+let cart=[]; // {key,name,detail,price,q}
+try{cart=JSON.parse(localStorage.getItem('lf_cart')||'[]')}catch(e){}
+
+const trad=M.filter(x=>x.t);
+const pick={c1:trad[0].n,c2:trad[1].n};
+function chips(){['c1','c2'].forEach(k=>{$(k).innerHTML=trad.map(x=>`<button type="button" data-k="${k}" data-v="${x.n}" aria-pressed="${pick[k]===x.n}">${x.n}</button>`).join('')});$('addCombo').textContent=`Quero o combo: ${pick.c1} + ${pick.c2}`}
+chips();
+document.querySelector('.pick').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;pick[b.dataset.k]=b.dataset.v;chips()});
+
+function q(key){const l=cart.find(x=>x.key===key);return l?l.q:0}
+function grid(){
+ $('grid').innerHTML=cats.map(c=>`<div><h3>${c}</h3>`+M.filter(x=>x.c===c).map(x=>`<div class="it"><div class="t"><b>${x.n}</b><small>${x.d}</small></div><span class="pr">${R(x.p)}</span><div class="qty">${q(x.id)?`<button type="button" class="m" data-m="${x.id}" aria-label="Remover ${x.n}">−</button><span>${q(x.id)}</span>`:''}<button type="button" data-a="${x.id}" aria-label="Adicionar ${x.n}">+</button></div></div>`).join('')+'</div>').join('');
+}
+function add(key,name,detail,price){const l=cart.find(x=>x.key===key);if(l)l.q++;else cart.push({key,name,detail,price,q:1});save()}
+function sub(key){const l=cart.find(x=>x.key===key);if(!l)return;l.q--;if(l.q<=0)cart=cart.filter(x=>x!==l);save()}
+function total(){return cart.reduce((s,x)=>s+x.price*x.q,0)}
+function save(){try{localStorage.setItem('lf_cart',JSON.stringify(cart))}catch(e){}render()}
+function render(){
+ grid();
+ const n=cart.reduce((s,x)=>s+x.q,0);
+ $('cart').innerHTML=cart.length?cart.map(x=>`<div class="ln"><div class="t">${x.q}× ${x.name}${x.detail?`<small>${x.detail}</small>`:''}</div><span class="v">${R(x.price*x.q)}</span><button type="button" data-m="${x.key}" aria-label="Remover um">−</button><button type="button" data-a2="${x.key}" aria-label="Adicionar um">+</button></div>`).join(''):'<p class="empty">Seu carrinho está vazio. Escolha um sabor no cardápio.</p>';
+ $('total').textContent=R(total());
+ $('navCart').textContent=`Pedido (${n})`;
+ $('barQ').textContent=n+(n===1?' item':' itens');$('barT').textContent=R(total());
+ $('bar').classList.toggle('on',n>0);
+}
+
+function msg(){
+ let t=`*NOVO PEDIDO – Novo Estilo Pizzaria*\n\n*Cliente:* ${$('nome').value.trim()}${REG?`\n*Região (anúncio):* ${REG}`:''}\n\n*Itens:*\n`;
+ t+=cart.map(x=>`• ${x.q}x ${x.name}${x.detail?` (${x.detail})`:''} – ${R(x.price*x.q)}`).join('\n');
+ t+=`\n\n*Total:* ${R(total())}`;
+ if($('obs').value.trim())t+=`\n*Obs.:* ${$('obs').value.trim()}`;
+ return t;
+}
+function check(){
+ if(!cart.length)return 'Adicione pelo menos um item ao pedido.';
+ if(!$('nome').value.trim())return 'Informe seu nome.';
+ return '';
+}
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-a]'),m=e.target.closest('[data-m]'),a2=e.target.closest('[data-a2]');
+ if(a){const x=M.find(y=>y.id===a.dataset.a);add(x.id,x.n,x.c==='Bebidas'?'':'Grande 8 fatias',x.p)}
+ if(m)sub(m.dataset.m);
+ if(a2){const l=cart.find(x=>x.key===a2.dataset.a2);if(l){l.q++;save()}}
+});
+$('addCombo').addEventListener('click',()=>{
+ const a=pick.c1,b=pick.c2;
+ add('combo:'+a+'|'+b,'Combo Sexta',`${a} + ${b} + Coca 1,5L`,COMBO);
+ const t=$('addCombo');t.textContent='Combo adicionado ✓';setTimeout(chips,1600);document.getElementById('pedido').scrollIntoView({behavior:'smooth'});
+});
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('wa').addEventListener('click',e=>{
+ const er=check();$('err').textContent=er;
+ if(er){e.preventDefault();return}
+ $('wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg())}`;
+});
+// Região vinda do link do anúncio: ?bairro=osasco ou #osasco
+let REG='';
+function regiao(){
+ let r='';
+ try{r=new URLSearchParams(location.search).get('bairro')||new URLSearchParams(location.search).get('regiao')||''}catch(e){}
+ if(!r&&location.hash.length>1&&!['promo','cardapio','pedido'].includes(location.hash.slice(1)))r=decodeURIComponent(location.hash.slice(1));
+ r=r.replace(/[-_+]/g,' ').replace(/[^\p{L}\p{N} ]/gu,'').trim().slice(0,40);
+ if(!r)return;
+ REG=r.toLowerCase().replace(/(^|\s)(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(Da|De|Do|Das|Dos|E)\b/g,w=>w.toLowerCase());
+ $('tg').textContent='Entrega grátis em '+REG;
+ $('zona').textContent='para '+REG;
+ $('zona2').textContent='Entrega grátis para '+REG+'.';
+}
+regiao();
+render();
+const io=new IntersectionObserver(e=>$('bar').classList.toggle('hide',e[0].isIntersecting));io.observe($('pedido'));
+}
+</script>
+</body>
+</html>
